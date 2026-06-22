@@ -1,0 +1,60 @@
+{
+  "stickers": [
+    {
+      "id": "wired.gif",
+      "name": "القلب النابض",
+      "emoji": "💖",
+      "points": 50,
+      "desc": "ملصق قلب متحرك رائع للتعليقات"
+    },
+    {
+      "id": "beat.gif",
+      "name": "نبضات الحب",
+      "emoji": "💗",
+      "points": 60,
+      "desc": "نبضات قلب سريعة معبرة"
+    },
+    {
+      "id": "beat1.gif",
+      "name": "نبضات هادئة",
+      "emoji": "💓",
+      "points": 40,
+      "desc": "حركة قلب هادئة وجميلة"
+    },
+    {
+      "id": "hover.gif",
+      "name": "القلب الطائر",
+      "emoji": "🎈",
+      "points": 70,
+      "desc": "قلب يطير بأسلوب جذاب"
+    },
+    {
+      "id": "hover-heartbeat.gif",
+      "name": "نبض طائر",
+      "emoji": "💕",
+      "points": 80,
+      "desc": "دمج بين الطيران والنبض"
+    },
+    {
+      "id": "pinch.gif",
+      "name": "القلب المنكمش",
+      "emoji": "🤏",
+      "points": 50,
+      "desc": "حركة انكماش للقلب مميزة"
+    },
+    {
+      "id": "pinch1.gif",
+      "name": "القلب السريع",
+      "emoji": "⚡",
+      "points": 55,
+      "desc": "حركة سريعة ومميزة للقلب"
+    },
+    {
+      "id": "apple-hover-pinch.gif",
+      "name": "سحر التفاحة",
+      "emoji": "🍎",
+      "points": 100,
+      "desc": "ملصق فاخر ثلاثي الحركات"
+    }
+  ]
+}
